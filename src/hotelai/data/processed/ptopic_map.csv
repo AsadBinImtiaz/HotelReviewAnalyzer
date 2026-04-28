@@ -1,0 +1,51 @@
+id,terms,topic
+0,"arrive,ask,book,call,check,day,early,leave,ready,room",Booking Room
+1,"chicken,dinner,fry,meal,menu,order,potato,salad,steak,try",Food & Dining
+2,"clean,clean room,clean staff,clean very,room,room clean,room very,stay,very,very clean",Hotel & Room Cleanliness
+3,"care,family,guest,help,manager,special,staff,thank,very,work",Great Service & Staff
+4,"central,empire,new,new york,nyx,square,subway,time square,times,york",Location & Attractions
+5,"atmosphere,bar,bartender,beer,cocktail,drink,fun,music,night,selection",Nightlife & Entertainment
+6,"area,family,hot,hot tub,indoor,kid,pool,pool area,spa,tub",Family & Leisure Amenities
+7,"breakfast,cereal,coffee,egg,fresh,fruit,hot,juice,tea,waffle",Breakfast & Beverages
+8,"bathroom,floor,large,lobby,room,screen,shower,small,tv,window",Hotel & Room Features
+9,"good place,great place,love place,place,place eat,place great,place not,place stay,place very,stay",Overall Experience
+10,"apartment,community,complex,enhance,issue,live,not,not enhance,office,place live",Apartment & Living
+11,"away,block,block away,location,minute,minute walk,right,station,street,walk",Getting Around & Location
+12,"accommodate,friendly,friendly helpful,friendly staff,friendly very,staff,staff friendly,staff very,very,very friendly",Friendly & Helpful Staff
+13,"love,love hotel,love love,love not,love place,love room,love stay,love very,stay love,very love",Great Experience
+14,"definitely recommend,not recommend,recommend,recommend hotel,recommend not,recommend place,recommend stay,recommend very,very,very recommend",Review & Recommendation
+15,"barbara,beach,bike,santa,santa barbara,state,state street,stay santa,visit santa,wine",Location & Activities
+16,"call front,desk,desk staff,desk very,front,front desk,hotel,lady,staff front,stay",Front Desk & Check-In
+17,"nice,nice hotel,nice place,nice room,nice staff,nice very,room nice,room very,very,very nice",Positive Experience
+18,"bad,know,not,people,read,review,thing,think,try,want",General Feedback
+19,"access,breakfast,breakfast free,free,free breakfast,free wife,internet,offer,offer free,wife",Amenities & Perks
+20,"amazing,amazing food,amazing service,amazing staff,amazing very,food amazing,place amazing,service amazing,staff amazing,very amazing",Amazing Food & Service
+21,"great,great hotel,great location,great room,great staff,hotel great,location,location great,room great,staff great",Location & Staff
+22,"away,away home,feel,feel home,feel very,feel welcome,home,home away,not feel,welcome",Comfort & Atmosphere
+23,"board,boarding,care,daycare,dog,groom,happy,pet,play,pup",Pets & Pet Services
+24,"food good,good,good food,good hotel,good not,good place,good service,good very,very,very good",Good Quality & Service
+25,"customer,customer service,good service,great service,outstanding,room service,service,service customer,service great,service very",Service Quality & Customer Care
+26,"atmosphere,food,food good,food great,food service,food very,good food,great food,service,service food",Dining Experience
+27,"cable,cable car,car,francisco,san,san francisco,square,union,union square,wharf",Transportation & Attractions
+28,"express,hampton,hampton inn,holiday,holiday inn,inn,inn express,inn not,inn very,stay",Hotel Chain & Stay
+29,"bedroom,bedroom suite,full,kitchen,living,living room,microwave,separate,sofa,suite",Suite & Room Features
+30,"fantastic,hotel,hotel stay,location,night,not,room,staff,stay,stay hotel",Overall Hotel Experience
+31,"come,come come,come not,come time,come very,definitely come,not come,stay come,time,time come",Stay & Return Intentions
+32,"bourbon,bourbon street,crawfish,french,french quarter,new,new orleans,nola,orleans,quarter",Food & Landmarks
+33,"awesome,awesome food,awesome place,awesome service,awesome staff,awesome very,food awesome,place awesome,service awesome,staff awesome",Exceptional Experience (Staff & Service)
+34,"excellent,excellent hotel,excellent location,excellent service,excellent staff,food excellent,hotel excellent,service,service excellent,staff excellent",Excellent Quality & Service
+35,"crust,favorite,garlic,garlic knot,good pizza,knot,knuckle,ninny,pizza,slice",Popular Food & Dishes
+36,"definitely,definitely come,definitely recommend,definitely return,definitely stay,hotel definitely,recommend,return,stay,stay definitely",Strong Recommendations & Intentions
+37,"beach,cana,clearwater,ocean,punt,punt cana,resort,right beach,sand,vacation",Resort & Beach
+38,"long,not,not wait,return,wait,wait come,wait not,wait return,wait staff,wait try",Waiting Time & Patience
+39,"car,downtown,drive,garage,lot,park,parking,parking lot,valet,valet parking","Parking, Valet & Transportation"
+40,"beautiful,beautiful room,enjoy,gorgeous,husband,lovely,room beautiful,view,wedding,wonderful",Scenic Views & Special Occasions
+41,"ago,family,last,last year,old,time,year,year ago,year not,year old",Memories & Experience Over Time
+42,"good price,great price,price,price reasonable,price very,reasonable,reasonable price,reasonably,reasonably price,very reasonable",Value & Pricing
+43,"airport,bus,car,driver,flight,pick,ride,shuttle,shuttle airport,use",Airport & Shuttle Services
+44,"beer,buffalo,garlic,good wing,great wing,hot,jug,sauce,wing,wing good",Food & Drinks
+45,"dining,experience,experience great,experience hotel,experience not,experience very,good experience,great experience,overall,wonderful experience",Overall Stay & Dining Experience
+46,"bed,bed comfortable,bed very,comfortable,comfortable bed,room,sleep,stay,very,very comfortable",Comfort & Sleep Quality
+47,"friendly helpful,helpful,helpful friendly,helpful room,helpful staff,staff,staff helpful,staff very,very,very helpful",Helpful & Friendly Staff
+48,"breakfast delicious,brunch,delicious,delicious breakfast,delicious food,delicious not,delicious service,delicious very,food delicious,very delicious",Food Quality & Taste
+49,"distance,distance walking,easy distance,restaurant,restaurant walking,shop,walk,walk distance,walking,walking distance",Proximity & Accessibility

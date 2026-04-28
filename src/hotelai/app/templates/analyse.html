@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="container-fluid">
+  <div class="card shadow-sm">
+    <div class="card-body">
+      <h5 class="card-title mb-3">Analyze a Review</h5>
+
+      <form id="analyse-form" class="row gy-3">
+        <div class="col-12 col-md-3">
+          <label class="form-label">State</label>
+          <select id="sel-state" class="form-select" required></select>
+        </div>
+        <div class="col-12 col-md-3">
+          <label class="form-label">City</label>
+          <select id="sel-city" class="form-select" required disabled></select>
+        </div>
+        <div class="col-12 col-md-3">
+          <label class="form-label">Hotel</label>
+          <select id="sel-hotel" class="form-select" required disabled></select>
+        </div>
+        <div class="col-12 col-md-3">
+          <label class="form-label">Review ID</label>
+          <select id="sel-review" class="form-select" required disabled></select>
+        </div>
+        <div class="col-12">
+          <button class="btn btn-dark" type="submit">Analyze</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <div id="result" class="mt-4"></div>
+</div>
+{% endblock %}

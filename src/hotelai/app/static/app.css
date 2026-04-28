@@ -1,0 +1,23 @@
+/* Overlay spinner */
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: rgba(255,255,255,0.8);
+  z-index: 1050;
+  display: grid;
+  place-items: center;
+  font-size: 1.1rem;
+}
+
+/* Stars → color classes */
+.badge-star-1 { background: #dc3545; color: #fff; } /* red */
+.badge-star-2 { background: #fd7e14; color: #000; } /* orange */
+.badge-star-3 { background: #0d6efd; color: #fff; } /* blue */
+.badge-star-4 { background: #b6e5c8; color: #0a3622; } /* light green */
+.badge-star-5 { background: #198754; color: #fff; } /* green */
+
+.card-section {
+  border-left: 3px solid rgba(0,0,0,0.1);
+  padding-left: 1rem;
+  margin-top: .75rem;
+}

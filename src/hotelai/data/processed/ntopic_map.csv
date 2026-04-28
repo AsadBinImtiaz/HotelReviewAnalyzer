@@ -1,0 +1,51 @@
+id,terms,topic
+0,"air,new,new york,room,room small,small,small room,tiny,very small,york",Room Size & Condition
+1,"ask,manager,manager not,not tell,refund,speak,speak manager,talk,tell,tell not",Management & Communication
+2,"bar,drink,eat,food,not,order,restaurant,table,taste,waitress",Bar & Dining Experience
+3,"call front,check,clerk,desk,desk clerk,desk not,desk staff,front,front desk,room",Front Desk & Check-In Service
+4,"apartment,complex,enhance,lease,live,management,month,not enhance,office,rent",Apartment Leasing & Living Experience
+5,"bed,bed bug,bite,bug,bug bed,bug bite,bug not,crawl,home,wake",Pest Issues & Bed Bugs
+6,"rude,rude not,rude staff,staff,staff not,staff rude,staff very,unhelpful,unprofessional,very rude",Staff Behavior & Attitude
+7,"bathroom,carpet,filthy,floor,mold,paper,shower,stain,toilet,wall",Cleanliness & Maintenance
+8,"avoid,bad place,dump,not,not place,place,place not,place stay,place very,stay place",Location & Overall Impression
+9,"bill,card,card company,card not,charge,charge credit,check,company,credit,credit card",Payment & Billing
+10,"ac,air,key,not,not work,tv,tv not,work,work not,work room",Room Amenities & Functionality
+11,"bed,bed not,double,double bed,king,queen,room,room bed,size,size bed",Bed & Bedding Quality
+12,"bad service,customer,customer not,customer service,poor,poor service,room service,service,service customer,service not",Service Quality & Customer Care
+13,"break,car,car not,drive,not park,park,park car,parking,steal,valet",Parking & Vehicle Safety
+14,"cigarette,cigarette smoke,not smoke,room,room smoking,smell smoke,smoke,smoke room,smoking,smoking room",Room & Air Quality (Smoking Issues)
+15,"clean,clean not,clean room,day,not,not clean,room,room clean,room not,towel",Room Cleanliness & Housekeeping
+16,"definitely,definitely recommend,not,not recommend,recommend,recommend hotel,recommend not,recommend place,recommend stay,very recommend",Recommendations & Reviews
+17,"15,20,30,arrive,check,hour,line,minute,ready,wait",Waiting Time & Delays
+18,"drug,lot,lot not,lot parking,parking,parking lot,parking not,people,safe,spot",Parking Lot & Safety Concerns
+19,"motel,not,not stay,room,stay,stay hotel,stay night,stay not,stay room,stay stay",Overall Stay Experience
+20,"money,money not,not waste,save,spend,time,time money,waste,waste money,waste time",Value for Money
+21,"bad,bad experience,bad hotel,bad not,bad service,experience,experience hotel,hotel stay,not bad,very bad",Negative Experiences & Complaints
+22,"cold,hot,hot water,not hot,shower,shower not,tub,water,water not,water shower",Water Temperature & Shower Issues
+23,"hotel,hotel not,hotel room,hotel stay,hotel very,not,not hotel,room,stay,stay hotel",Overall Hotel Experience
+24,"answer,answer phone,call,call hotel,call not,not answer,not call,number,phone,phone call",Communication & Phone Service
+25,"bed,bed sheet,blanket,blood,change,hair,pillow,sheet,sheet not,stain",Bedding & Linen
+26,"cancel,cancel reservation,cancellation,confirm,confirmation,email,policy,reservation,reservation cancel,reservation not",Reservations & Cancellations
+27,"carpet,carpet dirty,dirty,dirty carpet,dirty not,dirty room,room,room dirty,smelly,very dirty",Room Cleanliness Issues
+28,"breakfast,breakfast not,coffee,continental,continental breakfast,egg,free,free breakfast,morning,not breakfast",Breakfast & Food Services
+29,"close,door,door not,key,lock,open,open door,outside,room door,window",Room Security & Doors
+30,"00,charge,dollar,extra,fee,not pay,pay,pay extra,pay not,price",Pricing & Extra Charges
+31,"care,care customer,care guest,care not,management,management not,not,not care,staff not,very care",Customer Care & Management
+32,"allow,animal,bring,dog,dog not,friendly,not dog,owner,pet,pick",Pet Policies & Services
+33,"hotel star,negative,not star,rate,rating,star,star hotel,star not,zero,zero star",Hotel Rating & Reviews
+34,"day inn,express,hampton,hampton inn,holiday,holiday inn,inn,inn express,inn not,stay holiday",Hotel Chain & Stay
+35,"not write,post,read,read review,review,review hotel,review not,wish,write,write review",Reviews & Feedback
+36,"experience,horrible,horrible experience,horrible not,horrible service,hotel horrible,place horrible,room horrible,service horrible,very horrible",Negative Experience & Service
+37,"experience,hotel terrible,room terrible,service terrible,terrible,terrible experience,terrible not,terrible room,terrible service,very terrible",Negative Experience & Service
+38,"arrive,book,book hotel,book not,book room,booking,hotel book,not book,room,room book",Booking & Reservations
+39,"disappointed,hotel very,nice,not very,poor,room very,very,very disappointed,very nice,very not",Disappointment & Negative Feedback
+40,"hear,loud,morning,night,night not,night stay,noise,not sleep,sleep,stay night",Sleep Quality & Noise
+41,"away,away stay,far,far away,room away,run,stay,stay away,stay far,stay place",Negative Experience & Avoidance
+42,"ask,casino,come,come come,come hotel,come not,come room,not,not come,time",Return Visits & Intentions
+43,"ago,furniture,look,old,old not,room old,very old,year,year ago,year old",Aging Facilities & Condition
+44,"mildew,mold,musty,room,room smell,smell,smell bad,smell not,smell smoke,urine",Room Odor & Air Quality
+45,"good,good hotel,good location,good not,good thing,location,not good,thing,thing good,western",Location & Hotel Quality
+46,"definitely,definitely not,money,not,not worth,price,worth,worth money,worth price,worth stay",Value for Money & Worth
+47,"know,know not,let,look,not know,not want,people,think,walk,want",General Feedback & Comments
+48,"business,day,experience,guest,hilton,last,member,property,return,time",Hotel Experience & Loyalty
+49,"area,bar,beach,close,family,kid,pool,pool area,pool not,resort","Family, Pool & Resort Amenities"

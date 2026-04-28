@@ -1,0 +1,51 @@
+id,terms,topic
+0,"bathroom,bed,comfortable,king,large,pillow,room,size,small,tv",Room Size & Comfort
+1,"ask,call,day,later,leave,manager,phone,speak,tell,tell not",Management & Communication
+2,"chicken,delicious,eat,food,fry,meal,menu,order,salad,sauce",Dining & Food Quality
+3,"bathroom,carpet,dirty,filthy,hair,not,sheet,stain,towel,wall",Cleanliness & Maintenance
+4,"friendly,friendly helpful,friendly staff,helpful,staff,staff friendly,staff very,very,very friendly,very helpful",Friendly & Helpful Staff
+5,"call front,clerk,desk,desk clerk,desk not,desk staff,desk very,front,front desk,lady",Front Desk & Check-In
+6,"good place,great place,nice place,not,not place,place,place not,place stay,place very,stay",Location & Overall Impression
+7,"hotel,night,not,not stay,room,stay,stay hotel,stay night,stay not,stay stay",Overall Stay Experience
+8,"beach,beautiful,cana,food,ocean,punt,punt cana,resort,restaurant,vacation",Resort & Beach
+9,"breakfast,cereal,coffee,continental,egg,free,free breakfast,fruit,juice,waffle",Breakfast & Amenities
+10,"access,business,center,free,guest,hilton,hotel,internet,lobby,property",Business & Internet Services
+11,"nice,nice hotel,nice not,nice place,nice room,nice very,room nice,room very,very,very nice",Positive Experience & Quality
+12,"15,15 minute,20,20 minute,30,line,long,minute,not wait,wait",Waiting Time & Delays
+13,"food great,great,great hotel,great location,great place,great room,great service,hotel great,location,location great",Location & Quality
+14,"car,drive,garage,lot,park,parking,parking garage,parking lot,valet,valet parking",Parking & Vehicle Safety
+15,"hear,loud,night,noise,noisy,not sleep,sleep,sound,thin,wall",Sleep Quality & Noise
+16,"book,book hotel,book room,cancel,hotel,not book,rate,reservation,room,website",Booking & Reservations
+17,"apartment,complex,enhance,lease,live,management,month,not enhance,office,rent",Apartment Leasing & Living Experience
+18,"arrive,check,check not,early,hour,late,not ready,ready,room,room not",Booking & Check-In
+19,"definitely,definitely recommend,not recommend,recommend,recommend hotel,recommend not,recommend place,recommend stay,very,very recommend",Recommendations & Reviews
+20,"express,hampton,hampton inn,holiday,holiday inn,inn,inn express,inn not,residence,stay holiday",Hotel Chain & Stay
+21,"cheap,expect,money,not worth,pay,price,price not,reasonable,reasonably,worth",Value & Pricing
+22,"horrible,manager,money,not,rude,rude not,staff,staff rude,very,very rude",Staff Behavior & Attitude
+23,"away,block,distance,hotel,location,restaurant,station,street,walk,walking",Getting Around & Location
+24,"cigarette,cigarette smoke,room,room smell,smell,smell smoke,smoke,smoke room,smoking,smoking room",Smoke & Air Quality
+25,"central,new,new york,nyx,square,subway,time square,times,times square,york",Location & Attractions
+26,"ac,air,fix,key,not,not work,tv,work,work not,work room",Room Amenities & Functionality
+27,"area,child,family,hot tub,indoor,kid,pool,pool area,pool not,tub",Family & Leisure Amenities
+28,"bed,bed bug,bite,bug,bug bed,bug bite,bug not,crawl,sheet,wake",Pest Issues & Bed Bugs
+29,"clean,clean not,clean room,clean very,comfortable,not clean,room,room clean,very,very clean",Room Cleanliness & Housekeeping
+30,"food,food good,good,good food,good not,not good,pretty,pretty good,very,very good",Good Quality & Service
+31,"airport,airport shuttle,bus,cab,driver,flight,pick,shuttle,shuttle airport,taxi",Airport & Shuttle Services
+32,"cold,hot,hot water,not hot,pressure,shower,tub,water,water not,water pressure",Water & Shower (Temperature Issues)
+33,"account,bill,card,charge,charge credit,credit,credit card,fee,not charge,pay",Payment & Billing
+34,"bar,bar not,bartender,beer,cocktail,drink,fun,music,selection,sit",Nightlife & Entertainment
+35,"allow,bring,care,daycare,dog,dog not,owner,pet,pet friendly,pick",Pets & Pet Services
+36,"awesome,favorite,love,love hotel,love love,love not,love place,love room,love stay,very love",Stay Experience
+37,"ago,last,last year,not year,old,time,year,year ago,year not,year old",Memories & Experience Over Time
+38,"buffet,casino,circus,gamble,legacy,play,reno,silver,silver legacy,slot",Casino & Gambling
+39,"bad,bad experience,bad hotel,bad not,bad place,bad service,experience,not,not bad,very bad",Service Complaints
+40,"barbara,beach,motel,santa,santa barbara,sb,state,state street,stay santa,visit santa",Location & Activities
+41,"building,elevator,floor,floor not,high,high floor,room,room floor,view,view room",Building & Room View
+42,"customer,customer service,excellent,great service,poor,room service,service,service customer,service not,service very",Service Quality & Customer Care
+43,"big,big compel,compel,compel not,complain,not,not compel,not hotel,not not,not room",Complaints & Issues
+44,"feel,know,look,not know,people,review,thing,think,time,want",General Feedback & Comments
+45,"close,door,door not,key,lock,not open,open,open door,outside,window",Room Security & Doors
+46,"hotel,hotel star,not,not star,rating,reason,star,star hotel,star not,star rating",Hotel Rating & Reviews
+47,"cable,cable car,fisherman,francisco,san,san francisco,square,union,union square,wharf",Transportation & Attractions
+48,"bedroom,bedroom suite,embassy,embassy suite,kitchen,living,living room,separate,sofa,suite",Suite & Room Features
+49,"amazing,beautiful,enjoy,experience,feel,perfect,thank,very,visit,wonderful",Stay Experience & Service

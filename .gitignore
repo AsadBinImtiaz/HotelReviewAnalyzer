@@ -1,0 +1,83 @@
+# ============================================================================
+# Python
+# ============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+*.egg
+dist/
+build/
+*.whl
+
+# ============================================================================
+# Virtual environments
+# ============================================================================
+.venv/
+venv/
+env/
+
+# ============================================================================
+# IDE / Editor
+# ============================================================================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# ============================================================================
+# macOS
+# ============================================================================
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# ============================================================================
+# Jupyter Notebooks
+# ============================================================================
+.ipynb_checkpoints/
+
+# ============================================================================
+# Data — raw datasets, processed files, caches, backups (~20 GB)
+# Keep topic maps (tiny CSVs needed at runtime) and the data README
+# ============================================================================
+src/hotelai/data/raw/
+src/hotelai/data/collected/
+src/hotelai/data/backup/
+src/hotelai/data/pickles/
+src/hotelai/data/processed/*.csv
+!src/hotelai/data/processed/atopic_map.csv
+!src/hotelai/data/processed/ptopic_map.csv
+!src/hotelai/data/processed/ntopic_map.csv
+!src/hotelai/data/README.md
+
+# ============================================================================
+# Models — LLMs, checkpoints, caches (~3.6 GB)
+# Keep the README for setup instructions
+# ============================================================================
+src/hotelai/models/Qwen/
+src/hotelai/models/google/
+src/hotelai/models/checkpoints/
+src/hotelai/models/.cache/
+src/hotelai/models/aspect_model.pickle
+!src/hotelai/models/README.md
+
+# ============================================================================
+# SQLite caches (spell correction, topic cache)
+# ============================================================================
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# ============================================================================
+# Poetry / pip
+# ============================================================================
+poetry.lock
+
+# ============================================================================
+# Misc
+# ============================================================================
+*.log
+process_remaining_topics.py
+test/
